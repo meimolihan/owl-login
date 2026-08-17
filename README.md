@@ -11,7 +11,7 @@
 
 ## 🎥 演示视频
 
-<video src="owl-login.mp4" controls width="640" preload="metadata"></video>
+![猫头鹰登录演示](owl-login.gif)
 
 ## 🗂️ 项目结构
 
