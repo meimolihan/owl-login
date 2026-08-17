@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>不偷看密码的超萌猫头鹰</title>
+    <link rel="stylesheet" href="css/owl-login.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+    <script>
+        $(function () {
+            $('#password').on('focus', function () {
+                $('#owl').addClass('password');
+            }).on('blur', function () {
+                $('#owl').removeClass('password');
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="login-box">
+        <div class="owl" id="owl">
+            <div class="hand"></div>
+            <div class="hand hand-r"></div>
+            <div class="arms">
+                <div class="arm"></div>
+                <div class="arm arm-r"></div>
+            </div>
+        </div>
+        <div class="input-box">
+            <input type="text" placeholder="账号" autocomplete="username">
+            <input type="password" placeholder="密码" id="password" autocomplete="current-password">
+            <button type="button">登录</button>
+        </div>
+    </div>
+</body>
+</html>
